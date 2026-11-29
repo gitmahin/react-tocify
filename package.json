@@ -1,5 +1,5 @@
 {
-  "name": "react-mdxutils",
+  "name": "react-tocify",
   "version": "1.5.3",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -10,18 +10,26 @@
     "check-types": "tsc --noEmit"
   },
   "keywords": [
+    "toc",
+    "table-of-contents",
+    "react-toc",
     "mdx",
     "markdown",
-    "toc",
-    "anchors",
-    "utils",
-    "helper",
-    "active",
-    "hook",
-    "react",
-    "unified",
     "remark",
-    "slugger"
+    "mdast",
+    "mdast-util-toc",
+    "github-slugger",
+    "slugger",
+    "heading",
+    "headings",
+    "anchor-links",
+    "scrollspy",
+    "scroll-spy",
+    "active-heading",
+    "react-hook",
+    "react",
+    "nextjs",
+    "typescript"
   ],
   "files": [
     "dist/"
