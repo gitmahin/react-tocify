@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/gitmahin/react-tocify/main/public/logo.png" alt="react-tocify logo" width="120" height="120" />
+<img src="./public/logo.png" alt="react-tocify logo" width="320" />
 
 # react-tocify
 
