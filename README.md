@@ -6,7 +6,7 @@
 
 **Extract a Table of Contents from MDX / Markdown and highlight the active heading as you scroll.**
 
-[![npm version](https://badge.fury.io/js/react-tocify.svg)](https://www.npmjs.com/package/@reactlabs/tocify)
+[![npm version](https://badge.fury.io/js/@reactlabs%2Ftocify.svg)](https://www.npmjs.com/package/@reactlabs/tocify)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 ![TypeScript](https://img.shields.io/badge/TypeScript-ready-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-hook-61DAFB?logo=react&logoColor=black)
