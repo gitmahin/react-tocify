@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./public/logo.png" alt="react-tocify logo" width="320" />
+<img src="./public/logo.png" alt="@reactlabs/tocify logo" width="320" />
 
-# react-tocify
+# @reactlabs/tocify
 
 **Extract a Table of Contents from MDX / Markdown and highlight the active heading as you scroll.**
 
-[![npm version](https://badge.fury.io/js/react-tocify.svg)](https://www.npmjs.com/package/react-tocify)
+[![npm version](https://badge.fury.io/js/react-tocify.svg)](https://www.npmjs.com/package/@reactlabs/tocify)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 ![TypeScript](https://img.shields.io/badge/TypeScript-ready-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-hook-61DAFB?logo=react&logoColor=black)
@@ -21,16 +21,16 @@
 
 ---
 
-`react-tocify` is a lightweight package for extracting Table of Contents (TOC) items and a React hook to manage the active heading link based on scroll position.
+`@reactlabs/tocify` is a lightweight package for extracting Table of Contents (TOC) items and a React hook to manage the active heading link based on scroll position.
 
 **See [Live demo](https://tutorial-programmermahin.vercel.app/quick-learn/html)**
 
 ## 📦 Installation
 
-You can install `react-tocify` using npm:
+You can install `@reactlabs/tocify` using npm:
 
 ```bash
-npm install react-tocify
+npm install @reactlabs/tocify
 ```
 
 ## ✨ Features
@@ -42,14 +42,14 @@ npm install react-tocify
 
 ## 🚀 Usage
 
-`react-tocify` provides two main exports: a utility function (`generateTocFromMdx`) and a React hook (`useActiveHeading`).
+`@reactlabs/tocify` provides two main exports: a utility function (`generateTocFromMdx`) and a React hook (`useActiveHeading`).
 
 ### 1. `generateTocFromMdx(mdxContent: string): TocItem[]`
 
 This function modify the generated toc using `mdast-util-toc` and returns an array of heading objects, suitable for building a perfect Table of Contents.
 
 ```tsx
-import { generateTocFromMdx } from "react-tocify";
+import { generateTocFromMdx } from "@reactlabs/tocify";
 const toc = generateTocFromMdx(mdxContent);
 
 <ul className="leading-7">
@@ -87,7 +87,7 @@ This hook tracks the currently visible heading in a scrollable area and updates 
 **Example Usage in a React Component**
 
 ```tsx
-import { generateTocFromMdx, useActiveHeading } from "react-tocify";
+import { generateTocFromMdx, useActiveHeading } from "@reactlabs/tocify";
 
 const toc = generateTocFromMdx(mdxContent);
 const {
@@ -151,7 +151,7 @@ This package exports helpful TypeScript types you can use in your own code.
 - `TocItem`
 
 ```tsx
-import type { TocItem } from "react-tocify";
+import type { TocItem } from "@reactlabs/tocify";
 ```
 
 ## 🤝 Contributing
